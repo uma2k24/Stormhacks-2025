@@ -1,8 +1,8 @@
 // -----------------------------
 // Config
 // -----------------------------
-const EL_API_KEY = "sk_32454f6661293ee996467313112e60f063501985571290d0"; // hardcoded ElevenLabs key
-const GCP_API_KEY = "AIzaSyA-goMvDh6LwDhUUiJqJBCl_RYlbhTZReA"; // hardcoded GCP API key
+const EL_API_KEY = ""; // hardcoded ElevenLabs key
+const GCP_API_KEY = ""; // hardcoded GCP API key
 const MODEL_ID = "eleven_multilingual_v2";
 const EL_API_BASE_URL = "https://api.elevenlabs.io/v1/text-to-speech";
 const GCP_API_BASE_URL = "https://translation.googleapis.com/language/translate/v3";
